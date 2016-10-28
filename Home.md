@@ -1,0 +1,3 @@
+Welcome to the PuppetAutomataion wiki!
+
+>>STEPS TO INSTALL MASTER AND PUPPET AGENT ON EC2 INSTANCE
